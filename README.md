@@ -17,7 +17,7 @@
 
 ## アーキテクチャ概要
 
-これはNext.js 15 App Routerアーキテクチャで構築された日本の探偵事務所ウェブサイトです：
+これはNext.js 16 App Routerアーキテクチャで構築された日本の探偵事務所ウェブサイトです：
 
 ### プロジェクト構造
 ```
@@ -39,8 +39,8 @@ src/
 ```
 
 ### 主要技術
-- **Next.js 15** with App Router and Turbopack
-- **React 19** with TypeScript
+- **Next.js 16** with App Router and Turbopack
+- **React 19** with TypeScript 7
 - **TailwindCSS 4** for styling with PostCSS
 - **Biome** for linting, formatting, and import organization
 - **Swiper** for carousel/slider components

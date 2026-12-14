@@ -13,7 +13,9 @@ const SeminarItem = ({ href, title, postDate }: SeminarItemProps) => {
     <div className="py-3 w-full text-sm border-b border-gray-200">
       <div className="mb-1 text-gray-600">
         {postDate}
-        <span className="inline-block px-1 mx-2 text-[10px] text-white bg-gray-600">Information</span>
+        <span className="inline-block px-1 mx-2 text-[10px] text-white bg-gray-600">
+          Information
+        </span>
       </div>
       <p>
         <Link href={href} className="hover:underline">
@@ -50,7 +52,9 @@ const Footer = () => {
 
           <div className="p-4 md:p-0 md:w-1/3">
             <div className="-mt-4 w-full border-b border-gray-300">
-              <h4 className="inline-block py-2 text-lg font-bold border-b border-black">セミナー情報</h4>
+              <h4 className="inline-block py-2 text-lg font-bold border-b border-black">
+                セミナー情報
+              </h4>
             </div>
             {[...seminarInformation].reverse().map((item, i) => (
               <SeminarItem key={i} href={item.href} title={item.title} postDate={item.postDate} />

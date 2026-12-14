@@ -6,13 +6,16 @@
 
 これはTypeScript、TailwindCSS、Biomeをリント/フォーマットに使用するNext.jsプロジェクトです。
 
-- `pnpm dev` - Turbopackで開発サーバーを起動
-- `pnpm build` - Turbopackでビルドし、静的サイトを`out/`に出力
-- `pnpm check` - src/でBiomeチェックを実行し問題を自動修正
-- `pnpm lint` - src/でBiomeリンターを実行し問題を自動修正
-- `pnpm format` - src/でBiomeを使用してコードをフォーマット
+Bunは`package.json`の`packageManager`で指定したバージョンを使います。Next.jsの実行にはNode.js LTSが必要です。
 
-**重要**: 変更後は必ず`pnpm check`を実行して、コード品質とフォーマット基準を満たしていることを確認してください。
+- `bun install --frozen-lockfile` - `bun.lock`に従って依存関係をインストール
+- `bun run dev` - Turbopackで開発サーバーを起動
+- `bun run build` - Turbopackでビルドし、静的サイトを`out/`に出力
+- `bun run check` - src/でBiomeチェックを実行し問題を自動修正
+- `bun run lint` - src/でBiomeリンターを実行し問題を自動修正
+- `bun run format` - src/でBiomeを使用してコードをフォーマット
+
+**重要**: 変更後は必ず`bun run check`を実行して、コード品質とフォーマット基準を満たしていることを確認してください。
 
 ## アーキテクチャ概要
 

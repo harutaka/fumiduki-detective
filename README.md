@@ -7,8 +7,7 @@
 これはTypeScript、TailwindCSS、Biomeをリント/フォーマットに使用するNext.jsプロジェクトです。
 
 - `pnpm dev` - Turbopackで開発サーバーを起動
-- `pnpm build` - Turbopackでプロダクションバンドルをビルド
-- `pnpm start` - プロダクションサーバーを起動
+- `pnpm build` - Turbopackでビルドし、静的サイトを`out/`に出力
 - `pnpm check` - src/でBiomeチェックを実行し問題を自動修正
 - `pnpm lint` - src/でBiomeリンターを実行し問題を自動修正
 - `pnpm format` - src/でBiomeを使用してコードをフォーマット
@@ -66,3 +65,9 @@ src/
 - `topicInformation.ts` - トピック/記事情報
 
 このサイトは外部API依存なしで静的生成され、探偵事務所のサービス紹介に焦点を当てます。
+
+### デプロイ
+GitHub Pages（https://harutaka.github.io/fumiduki-detective/ ）で公開しています。
+- `main`ブランチへのpushで`.github/workflows/deploy.yml`が実行され、`out/`がデプロイされる
+- `next.config.ts`で`output: "export"`と`basePath: "/fumiduki-detective"`を設定している
+- `public/`の画像は文字列パス（`"/img/xxx.jpg"`）ではなく`import`して使う（basePathが付与されないため）

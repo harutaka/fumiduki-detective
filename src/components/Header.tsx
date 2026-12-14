@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import tanteiLogo from "@/../public/img/tanteilogo.png";
 
 const menuIcon = () => {
   return (
@@ -50,7 +51,7 @@ const Header = ({ current }: HeaderProps) => {
         <h1 className={`text-2xl whitespace-nowrap md:my-4 md:mr-8 md:w-full md:text-left ${scroll ? "hidden" : ""}`}>
           <div className="max-h-16 flex justify-center">
             <Link href="/">
-              <Image src="/img/tanteilogo.png" alt="文月探偵事務所" width={250} height={60} />
+              <Image src={tanteiLogo} alt="文月探偵事務所" width={250} height={60} />
             </Link>
           </div>
         </h1>

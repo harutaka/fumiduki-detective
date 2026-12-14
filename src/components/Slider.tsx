@@ -3,6 +3,9 @@
 import Image from "next/image";
 import { A11y, Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
+import slide01Img from "@/../public/img/slide01.jpg";
+import slide02Img from "@/../public/img/slide02.jpg";
+import slide03Img from "@/../public/img/slide03.jpg";
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -10,10 +13,10 @@ import "swiper/css/pagination";
 
 const Slider = () => {
   const slideImgArr = [
-    { src: "/img/slide01.jpg", className: "", message: "徹底した情報管理と秘密厳守", message2: "" },
-    { src: "/img/slide02.jpg", className: "opacity-40", message: "地域に密着、地域と共に歩む", message2: "" },
+    { src: slide01Img, className: "", message: "徹底した情報管理と秘密厳守", message2: "" },
+    { src: slide02Img, className: "opacity-40", message: "地域に密着、地域と共に歩む", message2: "" },
     {
-      src: "/img/slide03.jpg",
+      src: slide03Img,
       className: "opacity-40",
       message: "問題やトラブルの解決に向け",
       message2: "全力でサポートいたします。",

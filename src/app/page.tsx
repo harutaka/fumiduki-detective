@@ -1,6 +1,8 @@
 import type { NextPage } from "next";
 import akusyuImg from "@/../public/img/akusyu.jpg";
 import areaImg from "@/../public/img/area.jpg";
+import intermiddle01Img from "@/../public/img/intermiddle01.jpg";
+import intermiddle02Img from "@/../public/img/intermiddle02.jpg";
 import kaikeiImg from "@/../public/img/kaikei.jpg";
 import CoverImage from "@/components/CoverImage";
 import CtaBlock from "@/components/CtaBlock";
@@ -71,7 +73,7 @@ const Home: NextPage = () => {
             ))}
           </section>
 
-          <CoverImage className="md:bg-[url('/img/intermiddle01.jpg')]" />
+          <CoverImage src={intermiddle01Img} />
 
           <section className="my-16">
             <H2title title="調査内容" />
@@ -82,7 +84,7 @@ const Home: NextPage = () => {
             </div>
           </section>
 
-          <CoverImage className="md:bg-[url('/img/intermiddle02.jpg')]" />
+          <CoverImage src={intermiddle02Img} />
 
           <section className="my-16">
             <H2title title="よくあるご質問" />

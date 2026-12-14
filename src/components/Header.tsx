@@ -7,15 +7,32 @@ import tanteiLogo from "@/../public/img/tanteilogo.png";
 
 const menuIcon = () => {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-6 h-6"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth={2}
+        d="M4 6h16M4 12h16M4 18h16"
+      />
     </svg>
   );
 };
 
 const closeIcon = () => {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-6 h-6"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+    >
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
     </svg>
   );
@@ -45,10 +62,15 @@ const Header = ({ current }: HeaderProps) => {
 
   return (
     // スクロールしたらnavを最上部固定する。ただしモバイルの場合は固定しない。
-    <header id="top" className={`z-10 w-full ${!open && scroll ? "fixed top-0 left-0 bg-white" : ""}`}>
+    <header
+      id="top"
+      className={`z-10 w-full ${!open && scroll ? "fixed top-0 left-0 bg-white" : ""}`}
+    >
       {/* site-header-container */}
       <div className="px-4 mx-auto w-full max-w-6xl md:flex">
-        <h1 className={`text-2xl whitespace-nowrap md:my-4 md:mr-8 md:w-full md:text-left ${scroll ? "hidden" : ""}`}>
+        <h1
+          className={`text-2xl whitespace-nowrap md:my-4 md:mr-8 md:w-full md:text-left ${scroll ? "hidden" : ""}`}
+        >
           <div className="max-h-16 flex justify-center">
             <Link href="/">
               <Image src={tanteiLogo} alt="文月探偵事務所" width={250} height={60} />

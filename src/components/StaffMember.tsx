@@ -16,7 +16,9 @@ const StaffMember = ({ name, src, roleName, detail }: StaffMemberProps) => {
       </div>
 
       <div className="md:w-2/3">
-        <h3 className="pt-4 font-serif text-3xl font-bold text-blue-800 md:pt-0 md:text-5xl">{name}</h3>
+        <h3 className="pt-4 font-serif text-3xl font-bold text-blue-800 md:pt-0 md:text-5xl">
+          {name}
+        </h3>
         <p className="my-2 text-sm">{roleName}</p>
 
         <hr className="my-4 border-gray-300" />
